@@ -1,0 +1,202 @@
+{
+  "id": "chapter4",
+  "title": "蓝色社团展",
+  "nodes": [
+    {
+      "id": "c401",
+      "type": "event",
+      "background": "panorama_library_day",
+      "bgm": "blue_booth_showcase",
+      "visibleCharacters": [
+        { "characterId": "xieyin", "expression": "proud", "position": "left" },
+        { "characterId": "aku", "expression": "grin", "position": "front-left" },
+        { "characterId": "mako", "expression": "smile", "position": "front-right" },
+        { "characterId": "huilan", "expression": "soft", "position": "right" }
+      ],
+      "next": "c402"
+    },
+    {
+      "id": "c402",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "第二天的社团展把教学区一角变成了小小的蓝色海湾。食堂潮汐图、操场高速路线、低频声音角和洄游展板，挤在同一张长桌上，却意外地协调。",
+      "next": "c403"
+    },
+    {
+      "id": "c403",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "proud",
+      "position": "left",
+      "voice": "xieyin_c403.ogg",
+      "text": "参观入口在左，体验区在中间，出口向右。任何人逆流而上，我都会礼貌地把他导回主航道。",
+      "next": "c404"
+    },
+    {
+      "id": "c404",
+      "type": "line",
+      "speaker": "aku",
+      "expression": "grin",
+      "position": "front-left",
+      "voice": "aku_c404.ogg",
+      "text": "我负责热场！三十秒介绍完四个展区，保证不撞人，不漏词，不被蟹音记过。",
+      "next": "c405"
+    },
+    {
+      "id": "c405",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "smile",
+      "position": "front-right",
+      "voice": "mako_c405.ogg",
+      "text": "声音角已经调好。只要把耳机戴上，就能听见雨声、脚步声和很远很远的水下回声。",
+      "next": "c406"
+    },
+    {
+      "id": "c406",
+      "type": "line",
+      "speaker": "huilan",
+      "expression": "soft",
+      "position": "right",
+      "voice": "huilan_c406.ogg",
+      "text": "洄游展板不需要人们立刻记住所有名词。只要他们愿意多看一眼路线，就已经不是空白。",
+      "next": "c407"
+    },
+    {
+      "id": "c407",
+      "type": "choice",
+      "text": "社团展最后一小时，你最想留在哪个展区帮忙？",
+      "choices": [
+        {
+          "label": "帮蟹音维护食堂潮汐图",
+          "condition": { "xieyin_affection": 2 },
+          "setFlags": { "final_focus": "xieyin" },
+          "next": "c408_xieyin"
+        },
+        {
+          "label": "陪赤羽完成高速路线演示",
+          "condition": { "aku_affection": 2 },
+          "setFlags": { "final_focus": "aku" },
+          "next": "c408_aku"
+        },
+        {
+          "label": "和槿蓝守着低频声音角",
+          "condition": { "mako_affection": 2 },
+          "setFlags": { "final_focus": "mako" },
+          "next": "c408_mako"
+        },
+        {
+          "label": "陪洄澜讲完洄游展板",
+          "condition": { "huilan_affection": 2 },
+          "setFlags": { "final_focus": "huilan" },
+          "next": "c408_huilan"
+        },
+        {
+          "label": "留在大家中间补位",
+          "setFlags": { "final_focus": "group" },
+          "next": "c408_group"
+        }
+      ]
+    },
+    {
+      "id": "c408_xieyin",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "flustered",
+      "position": "front",
+      "voice": "xieyin_c408.ogg",
+      "text": "你站这里。不是因为我需要帮手，是因为你已经知道哪里最容易堵住。别笑，认真工作。",
+      "next": "c409_xieyin"
+    },
+    {
+      "id": "c409_xieyin",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "你和蟹音把最后一批参观者送出展区。她在记录表角落画了一个小小的勾，像给你也留了一个位置。",
+      "next": "c420"
+    },
+    {
+      "id": "c408_aku",
+      "type": "line",
+      "speaker": "aku",
+      "expression": "grin",
+      "position": "front",
+      "voice": "aku_c408.ogg",
+      "text": "准备好了吗？这次不是冲刺，是巡航。能跟上我的节奏，就能看见路线变亮的瞬间。",
+      "next": "c409_aku"
+    },
+    {
+      "id": "c409_aku",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "赤羽放慢速度等你并肩。夕光从她身后掠过，那条蓝银色的水线不再突兀，像邀请你一起读懂流向。",
+      "next": "c420"
+    },
+    {
+      "id": "c408_mako",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "shy",
+      "position": "front",
+      "voice": "mako_c408.ogg",
+      "text": "你选这里啊。那就帮我听最后一段。不是校对，只是确认它有没有被你记住。",
+      "next": "c409_mako"
+    },
+    {
+      "id": "c409_mako",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "耳机里传来低低的潮声。槿蓝没有看你，却在你摘下耳机前轻声说：你刚才的呼吸，比昨天稳定。",
+      "next": "c420"
+    },
+    {
+      "id": "c408_huilan",
+      "type": "line",
+      "speaker": "huilan",
+      "expression": "soft",
+      "position": "front",
+      "voice": "huilan_c408.ogg",
+      "text": "那就站在我旁边。有人问起路线时，你先回答。让我听听你会如何把尊重说出口。",
+      "next": "c409_huilan"
+    },
+    {
+      "id": "c409_huilan",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "你讲完最后一句说明时，洄澜把展板边缘压平。她的指尖停了一下，像终于允许一条新支流汇入地图。",
+      "next": "c420"
+    },
+    {
+      "id": "c408_group",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "你没有固定在某个展区，而是在四个人之间来回补位。递胶带、接传单、解释路线、调整耳机，像被这张蓝色长桌正式纳入循环。",
+      "next": "c420"
+    },
+    {
+      "id": "c420",
+      "type": "event",
+      "setFlags": { "demo_complete": true },
+      "visibleCharacters": [
+        { "characterId": "xieyin", "expression": "proud", "position": "left" },
+        { "characterId": "aku", "expression": "grin", "position": "front-left" },
+        { "characterId": "mako", "expression": "smile", "position": "front-right" },
+        { "characterId": "huilan", "expression": "soft", "position": "right" }
+      ],
+      "next": "c421"
+    },
+    {
+      "id": "c421",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "闭展铃响起时，四个声音叠在一起：秩序、速度、回声和回家的路线。它们不像答案，更像一条刚开始变宽的水流。",
+      "next": "c422"
+    },
+    {
+      "id": "c422",
+      "type": "ending",
+      "title": "Demo 完成：海风与洄游的约定",
+      "text": "你成为了水生生物叙事社的第一位人类成员。临港的风掠过校园，报名表在你手中安静下来，只剩下一行新的字：下一次，请一起去听真正的海。"
+    }
+  ]
+}

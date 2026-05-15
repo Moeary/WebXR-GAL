@@ -1,0 +1,76 @@
+[
+  {
+    "id": "mako",
+    "displayName": "槿蓝",
+    "species": "sperm_whale",
+    "age": 21,
+    "role": "海洋科学学院学生",
+    "bio": "安静、记忆力极强，喜欢在图书馆靠窗的位置听低频白噪音。",
+    "sprite": {
+      "basePath": "/assets/characters/mako/",
+      "expressions": {
+        "neutral": "neutral.webp",
+        "smile": "smile.webp",
+        "shy": "shy.webp",
+        "thinking": "thinking.webp"
+      }
+    },
+    "voiceBasePath": "/assets/voice/mako/",
+    "color": "#6D8FB8"
+  },
+  {
+    "id": "aku",
+    "displayName": "赤羽",
+    "species": "bluefin_tuna",
+    "age": 20,
+    "role": "运动社团成员",
+    "bio": "行动快，说话也快，常在食堂和操场之间来回冲刺。",
+    "sprite": {
+      "basePath": "/assets/characters/aku/",
+      "expressions": {
+        "neutral": "neutral.webp",
+        "grin": "grin.webp",
+        "annoyed": "annoyed.webp"
+      }
+    },
+    "voiceBasePath": "/assets/voice/aku/",
+    "color": "#D95B59"
+  },
+  {
+    "id": "xieyin",
+    "displayName": "蟹音",
+    "species": "mitten_crab",
+    "age": 22,
+    "role": "学生会后勤负责人",
+    "bio": "嘴硬心软，做事横向推进，擅长把混乱活动整理成表格。",
+    "sprite": {
+      "basePath": "/assets/characters/xieyin/",
+      "expressions": {
+        "neutral": "neutral.webp",
+        "proud": "proud.webp",
+        "flustered": "flustered.webp"
+      }
+    },
+    "voiceBasePath": "/assets/voice/xieyin/",
+    "color": "#B66A3C"
+  },
+  {
+    "id": "huilan",
+    "displayName": "洄澜",
+    "species": "chinese_sturgeon",
+    "age": 23,
+    "role": "水产与生命方向研究生，长江口保护志愿者",
+    "bio": "外表冷静、说话有古典感，对“回到来处”这件事异常执着。她把洄游看成承诺，把校园地图看成水流。",
+    "sprite": {
+      "basePath": "/assets/characters/huilan/",
+      "expressions": {
+        "neutral": "neutral.webp",
+        "soft": "soft.webp",
+        "serious": "serious.webp",
+        "distant": "distant.webp"
+      }
+    },
+    "voiceBasePath": "/assets/voice/huilan/",
+    "color": "#78909C"
+  }
+]

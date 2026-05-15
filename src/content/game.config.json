@@ -1,0 +1,17 @@
+{
+  "gameId": "shou-aquatic-demo",
+  "title": "海风课间：海大水族恋爱物语",
+  "contentVersion": 1,
+  "startChapter": "prologue",
+  "startNode": "p001",
+  "defaultTextSpeed": 32,
+  "audio": {
+    "bgmVolume": 0.6,
+    "voiceVolume": 0.9,
+    "sfxVolume": 0.7
+  },
+  "routes": {
+    "web": "/game",
+    "vr": "/vr"
+  }
+}

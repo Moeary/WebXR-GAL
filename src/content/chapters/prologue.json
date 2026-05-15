@@ -1,0 +1,93 @@
+{
+  "id": "prologue",
+  "title": "临港海风的第一节课",
+  "nodes": [
+    {
+      "id": "p001",
+      "type": "line",
+      "background": "panorama_library_day",
+      "bgm": "morning_breeze",
+      "speaker": "narrator",
+      "text": "开学第一周，临港的风把海水味吹进了校园。你抱着社团招新传单，站在食堂门口发呆。",
+      "next": "p002"
+    },
+    {
+      "id": "p002",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "proud",
+      "voice": "xieyin_p002.ogg",
+      "position": "front",
+      "enter": true,
+      "text": "新同学，别挡在队伍横向移动的路线中间。食堂高峰期要像潮汐一样有秩序。",
+      "next": "p003"
+    },
+    {
+      "id": "p003",
+      "type": "choice",
+      "text": "你准备怎么回应？",
+      "choices": [
+        {
+          "label": "道歉并请她推荐午饭",
+          "setFlags": { "asked_lunch_tip": true, "xieyin_affection": 1, "chose_order": true },
+          "next": "p004a"
+        },
+        {
+          "label": "问她是不是学生会的人",
+          "setFlags": { "asked_student_union": true },
+          "next": "p004b"
+        }
+      ]
+    },
+    {
+      "id": "p004a",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "flustered",
+      "voice": "xieyin_p004a.ogg",
+      "position": "front",
+      "text": "推、推荐？那就二食堂二楼吧。别误会，我只是熟悉路线。",
+      "next": "p005a"
+    },
+    {
+      "id": "p005a",
+      "type": "event",
+      "setFlags": { "trusted_aquatic_secret": true },
+      "next": "p006"
+    },
+    {
+      "id": "p004b",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "neutral",
+      "voice": "xieyin_p004b.ogg",
+      "position": "front",
+      "text": "学生会后勤。也就是说，我负责让大家不要在关键节点堵成一只不会走路的蟹笼。",
+      "next": "p006"
+    },
+    {
+      "id": "p006",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "你正要再问，书包里的报名表忽然潮了一角，最后一行字浮出来：能听见水流的人，请来报道。",
+      "next": "p007"
+    },
+    {
+      "id": "p007",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "proud",
+      "voice": "xieyin_p007.ogg",
+      "position": "front",
+      "text": "别紧张。海风偶尔会把奇怪的东西吹到新生手里。你先把午饭吃了，再决定要不要追着水流跑。",
+      "next": "p008"
+    },
+    {
+      "id": "p008",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "你记住了她的名字。午饭高峰的广播响起时，远处一道红蓝色的身影像穿过水面的光，正朝食堂门口冲来。",
+      "next": "chapter1:c101"
+    }
+  ]
+}

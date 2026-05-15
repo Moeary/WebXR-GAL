@@ -1,0 +1,237 @@
+{
+  "id": "chapter3",
+  "title": "洄游夜巡",
+  "nodes": [
+    {
+      "id": "c301",
+      "type": "event",
+      "background": "panorama_main_building_rain",
+      "bgm": "evening_current",
+      "visibleCharacters": [],
+      "next": "c302"
+    },
+    {
+      "id": "c302",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "傍晚下过一阵细雨。路面把教学楼和路灯倒映成断续的光带，像一张被水浸湿的校园地图。",
+      "next": "c303"
+    },
+    {
+      "id": "c303",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "neutral",
+      "position": "front-left",
+      "voice": "mako_c303.ogg",
+      "text": "她在前面的生态展示准备区。说话时别急，洄澜学姐会先听你怎么停顿。",
+      "next": "c304"
+    },
+    {
+      "id": "c304",
+      "type": "line",
+      "speaker": "huilan",
+      "expression": "serious",
+      "position": "front",
+      "voice": "huilan_c304.ogg",
+      "enter": true,
+      "text": "新来的记录者。槿蓝说你能听见一点水声，但听见不等于理解。",
+      "next": "c305"
+    },
+    {
+      "id": "c305",
+      "type": "line",
+      "speaker": "huilan",
+      "expression": "distant",
+      "position": "front",
+      "voice": "huilan_c305.ogg",
+      "text": "如果一条回家的路被截断，记住地图还有意义吗？",
+      "next": "c306"
+    },
+    {
+      "id": "c306",
+      "type": "choice",
+      "text": "你怎样回答洄澜的提问？",
+      "choices": [
+        {
+          "label": "用科学数据证明路线仍值得修复",
+          "setFlags": { "chose_science": true, "huilan_affection": 1, "chapter3_answer": "science" },
+          "next": "c307_science"
+        },
+        {
+          "label": "说地图也是故乡记忆的一部分",
+          "setFlags": { "chose_memory": true, "huilan_affection": 2, "chapter3_answer": "memory" },
+          "next": "c307_memory"
+        },
+        {
+          "label": "把校园日常比作一条暂时安全的支流",
+          "setFlags": { "chose_campus_life": true, "huilan_affection": 1, "chapter3_answer": "campus_life" },
+          "next": "c307_campus"
+        }
+      ]
+    },
+    {
+      "id": "c307_science",
+      "type": "line",
+      "speaker": "huilan",
+      "expression": "serious",
+      "position": "front",
+      "voice": "huilan_c307_science.ogg",
+      "text": "数据可以成为桥的一部分。只是不要忘了，桥下经过的不是样本，是活着的生命。",
+      "next": "c308"
+    },
+    {
+      "id": "c307_memory",
+      "type": "line",
+      "speaker": "huilan",
+      "expression": "soft",
+      "position": "front",
+      "voice": "huilan_c307_memory.ogg",
+      "text": "记忆不是退路，却能让人知道自己为何还要向前。这个回答，比我预想得稳。",
+      "next": "c308"
+    },
+    {
+      "id": "c307_campus",
+      "type": "line",
+      "speaker": "huilan",
+      "expression": "neutral",
+      "position": "front",
+      "voice": "huilan_c307_campus.ogg",
+      "text": "支流也有意义。只要它不是让人遗忘主河道的借口。",
+      "next": "c308"
+    },
+    {
+      "id": "c308",
+      "type": "event",
+      "visibleCharacters": [
+        { "characterId": "mako", "expression": "smile", "position": "front-left" },
+        { "characterId": "huilan", "expression": "neutral", "position": "front-right" }
+      ],
+      "next": "c309"
+    },
+    {
+      "id": "c309",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "展示桌上摊着三类材料：校园日常照片说明、长江口生态数据卡、以及一叠手写的迁徙路线记忆。它们都等着被放进同一个展板。",
+      "next": "c310"
+    },
+    {
+      "id": "c310",
+      "type": "choice",
+      "text": "夜巡展示需要你先帮忙整理哪一部分？",
+      "choices": [
+        {
+          "label": "校对生态数据卡，让说明更准确",
+          "setFlags": { "chose_science": true, "huilan_affection": 2, "chapter3_material": "science" },
+          "next": "c311_science"
+        },
+        {
+          "label": "整理迁徙路线记忆，让文字更有人情",
+          "setFlags": { "chose_memory": true, "huilan_affection": 2, "chapter3_material": "memory" },
+          "next": "c311_memory"
+        },
+        {
+          "label": "设计校园导览动线，让路过的人愿意停下",
+          "setFlags": { "chose_campus_life": true, "huilan_affection": 2, "chapter3_material": "campus_life" },
+          "next": "c311_campus"
+        }
+      ]
+    },
+    {
+      "id": "c311_science",
+      "type": "line",
+      "speaker": "huilan",
+      "expression": "soft",
+      "position": "front-right",
+      "voice": "huilan_c311_science.ogg",
+      "text": "你没有把数字当成装饰。很好。准确是尊重的第一步。",
+      "next": "c312"
+    },
+    {
+      "id": "c311_memory",
+      "type": "line",
+      "speaker": "huilan",
+      "expression": "soft",
+      "position": "front-right",
+      "voice": "huilan_c311_memory.ogg",
+      "text": "你保留了那些不够漂亮的句子。它们像水底的石头，粗糙，却能让人知道河床还在。",
+      "next": "c312"
+    },
+    {
+      "id": "c311_campus",
+      "type": "line",
+      "speaker": "huilan",
+      "expression": "neutral",
+      "position": "front-right",
+      "voice": "huilan_c311_campus.ogg",
+      "text": "让路过的人愿意停下，也是一种保护。不是每个人都会先读数据，但每个人都可能先被一阵风留住。",
+      "next": "c312"
+    },
+    {
+      "id": "c312",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "你们把展板中心留给一条银灰色的迁徙线。它不是标本标签，也不是奇观说明，而是一段仍在被守护的生活。",
+      "next": "c313"
+    },
+    {
+      "id": "c313",
+      "type": "line",
+      "speaker": "huilan",
+      "expression": "soft",
+      "position": "front-right",
+      "voice": "huilan_c313.ogg",
+      "text": "我不喜欢别人把我的来处说成传说、食材或收藏。你今天至少避开了这些轻慢的词。",
+      "next": "c314"
+    },
+    {
+      "id": "c314",
+      "type": "event",
+      "setFlags": { "chapter3_complete": true },
+      "visibleCharacters": [
+        { "characterId": "xieyin", "expression": "proud", "position": "left" },
+        { "characterId": "aku", "expression": "grin", "position": "right" },
+        { "characterId": "huilan", "expression": "soft", "position": "front" }
+      ],
+      "next": "c315"
+    },
+    {
+      "id": "c315",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "proud",
+      "position": "left",
+      "voice": "xieyin_c315.ogg",
+      "text": "展板高度、参观路线、备用胶带都确认完毕。今晚的动线不会横向崩溃。",
+      "next": "c316"
+    },
+    {
+      "id": "c316",
+      "type": "line",
+      "speaker": "aku",
+      "expression": "grin",
+      "position": "right",
+      "voice": "aku_c316.ogg",
+      "text": "我负责把人从操场那边引过来。放心，这次是合规速度，蟹音已经用眼神给我限速了。",
+      "next": "c317"
+    },
+    {
+      "id": "c317",
+      "type": "line",
+      "speaker": "huilan",
+      "expression": "soft",
+      "position": "front",
+      "voice": "huilan_c317.ogg",
+      "text": "明天社团展结束后，如果你还愿意听，我可以告诉你更多关于长江口和返回之路的事。",
+      "next": "c318"
+    },
+    {
+      "id": "c318",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "【Chapter 3 完成：洄游夜巡】雨后的校园被夜风慢慢吹干。报名表上浮出第四个名字：洄澜。四个名字连在一起，像一条终于显形的水流。",
+      "next": "chapter4:c401"
+    }
+  ]
+}

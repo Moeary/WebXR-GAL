@@ -1,0 +1,223 @@
+{
+  "id": "chapter2",
+  "title": "图书馆低频回声",
+  "nodes": [
+    {
+      "id": "c201",
+      "type": "event",
+      "background": "panorama_library_day",
+      "bgm": "low_tide_library",
+      "visibleCharacters": [],
+      "next": "c202"
+    },
+    {
+      "id": "c202",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "下午的图书馆比食堂安静得多。玻璃窗外的风被建筑切成细细的声带，书页翻动时，像远处海面上反复靠岸的小浪。",
+      "next": "c203"
+    },
+    {
+      "id": "c203",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "neutral",
+      "position": "front",
+      "voice": "mako_c203.ogg",
+      "enter": true,
+      "text": "你走路的频率变了。午饭前是迷路的节拍，现在是有问题却不知道该问谁的节拍。",
+      "next": "c204"
+    },
+    {
+      "id": "c204",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "靠窗座位上的女生合上一本海洋声学笔记。她的声音很低，却清楚地落在你耳边，仿佛整间图书馆都替她把杂音滤掉了。",
+      "next": "c205"
+    },
+    {
+      "id": "c205",
+      "type": "choice",
+      "text": "面对槿蓝像是早就认识你的判断，你怎么回应？",
+      "choices": [
+        {
+          "label": "认真问她是不是也知道报名表",
+          "setFlags": { "mako_affection": 2, "trusted_aquatic_secret": true, "chapter2_response": "curious" },
+          "next": "c206_curiosity"
+        },
+        {
+          "label": "承认自己有点害怕",
+          "setFlags": { "mako_affection": 1, "chapter2_response": "afraid" },
+          "next": "c206_fear"
+        },
+        {
+          "label": "用玩笑问她是不是图书馆雷达",
+          "setFlags": { "mako_affection": 1, "chapter2_response": "humor" },
+          "next": "c206_humor"
+        }
+      ]
+    },
+    {
+      "id": "c206_curiosity",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "smile",
+      "position": "front",
+      "voice": "mako_c206_curiosity.ogg",
+      "text": "知道。那张表选择了你，或者说，你终于听见了它一直在发出的低频信号。",
+      "next": "c207"
+    },
+    {
+      "id": "c206_fear",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "thinking",
+      "position": "front",
+      "voice": "mako_c206_fear.ogg",
+      "text": "害怕是正常的。人在黑暗里听见海声，第一反应也不是浪漫，而是确认自己脚下有没有退路。",
+      "next": "c207"
+    },
+    {
+      "id": "c206_humor",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "shy",
+      "position": "front",
+      "voice": "mako_c206_humor.ogg",
+      "text": "雷达这个说法不太准确。鲸类更依赖回声。以及，你刚才把紧张藏在笑话后面，藏得不算成功。",
+      "next": "c207"
+    },
+    {
+      "id": "c207",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "thinking",
+      "position": "front",
+      "voice": "mako_c207.ogg",
+      "text": "先说明，我们不是怪谈，也不是校园传说。我们是以成人学生身份在这里学习的水生生命，暂时拥有和你相同的日常形态。",
+      "next": "c208"
+    },
+    {
+      "id": "c208",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "neutral",
+      "position": "front",
+      "voice": "mako_c208.ogg",
+      "text": "来这里，是为了记住人和水之间的关系。有人记得路线，有人记得秩序，有人记得速度。而我记得声音。",
+      "next": "c209"
+    },
+    {
+      "id": "c209",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "你想起食堂门口赤羽身后的蓝银色水线。那一瞬间不再像幻觉，而像你误入了某个早已存在的频段。",
+      "next": "c210"
+    },
+    {
+      "id": "c210",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "smile",
+      "position": "front",
+      "voice": "mako_c210.ogg",
+      "text": "报名表可以给我看看吗？它今天已经写下两个名字，纸张里的潮声会更清楚。",
+      "next": "c211"
+    },
+    {
+      "id": "c211",
+      "type": "choice",
+      "text": "你把报名表递给槿蓝时，最想确认什么？",
+      "choices": [
+        {
+          "label": "确认自己能否信任这份秘密",
+          "setFlags": { "trusted_aquatic_secret": true, "mako_affection": 2, "chapter2_focus": "trust" },
+          "next": "c212_trust"
+        },
+        {
+          "label": "确认表上有没有更多名字",
+          "setFlags": { "mako_affection": 1, "chapter2_focus": "names" },
+          "next": "c212_names"
+        },
+        {
+          "label": "确认她为什么记得那么多声音",
+          "setFlags": { "mako_affection": 2, "chapter2_focus": "memory" },
+          "next": "c212_memory"
+        }
+      ]
+    },
+    {
+      "id": "c212_trust",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "smile",
+      "position": "front",
+      "voice": "mako_c212_trust.ogg",
+      "text": "信任不是一次签名，是反复听见同一个人没有改变方向。你可以慢慢听。",
+      "next": "c213"
+    },
+    {
+      "id": "c212_names",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "thinking",
+      "position": "front",
+      "voice": "mako_c212_names.ogg",
+      "text": "有。只是下一行还没有完全浮出来。它在等你走到能理解那个名字的地方。",
+      "next": "c213"
+    },
+    {
+      "id": "c212_memory",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "shy",
+      "position": "front",
+      "voice": "mako_c212_memory.ogg",
+      "text": "因为声音不会真正消失。它只是变小，藏进墙壁、书脊、人的停顿里。只要足够安静，就还能找回来。",
+      "next": "c213"
+    },
+    {
+      "id": "c213",
+      "type": "event",
+      "setFlags": { "chapter2_complete": true },
+      "visibleCharacters": [
+        { "characterId": "mako", "expression": "thinking", "position": "front" }
+      ],
+      "next": "c214"
+    },
+    {
+      "id": "c214",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "槿蓝用指尖轻轻碰了碰纸角。报名表的空白处泛起一圈灰蓝色波纹，像有人在很远的水下敲了一下钟。",
+      "next": "c215"
+    },
+    {
+      "id": "c215",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "neutral",
+      "position": "front",
+      "voice": "mako_c215.ogg",
+      "text": "下一位你会遇见的前辈叫洄澜。她不太愿意相信人类会认真对待回家的路。",
+      "next": "c216"
+    },
+    {
+      "id": "c216",
+      "type": "line",
+      "speaker": "mako",
+      "expression": "smile",
+      "position": "front",
+      "voice": "mako_c216.ogg",
+      "text": "但如果你能把今天听见的东西带过去，也许她会愿意听你说一句完整的话。",
+      "next": "c217"
+    },
+    {
+      "id": "c217",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "【Chapter 2 完成：图书馆低频回声】你离开图书馆时，报名表上多了一行细小的字：槿蓝。纸面深处传来平静的潮声，像给下一段路留出的拍点。",
+      "next": "chapter3:c301"
+    }
+  ]
+}

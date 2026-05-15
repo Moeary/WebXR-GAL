@@ -1,0 +1,19 @@
+[workspace]
+authors = ["SHOU-GAL contributors"]
+channels = ["conda-forge"]
+name = "shou-gal"
+platforms = ["win-64"]
+version = "0.1.0"
+
+[dependencies]
+nodejs = ">=22,<23"
+
+[tasks]
+install = "npm install"
+dev = "npm run dev"
+build = "npm run build"
+preview = "npm run preview"
+typecheck = "npm run typecheck"
+lint = "npm run lint"
+test = "npm run test"
+validate-content = "npm run validate:content"

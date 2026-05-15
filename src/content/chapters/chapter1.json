@@ -1,0 +1,299 @@
+{
+  "id": "chapter1",
+  "title": "食堂潮汐与金枪鱼冲刺",
+  "nodes": [
+    {
+      "id": "c101",
+      "type": "event",
+      "background": "panorama_sports_center_day",
+      "visibleCharacters": [],
+      "next": "c102"
+    },
+    {
+      "id": "c102",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "午饭时间真正到来以后，校园像被看不见的潮汐线推着走。人流从教学楼、操场和社团摊位之间汇进同一个方向：食堂。",
+      "next": "c103"
+    },
+    {
+      "id": "c103",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "neutral",
+      "position": "front-left",
+      "voice": "xieyin_c103.ogg",
+      "text": "跟紧我。新生第一课：不要在刷卡口犹豫，不要在取餐窗口回头，也不要相信运动社团的人说“马上就到”。",
+      "next": "c104"
+    },
+    {
+      "id": "c104",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "蟹音把社团招新表夹在文件板下，像指挥一场小型海流演算。她的每一步都横向精准，刚好避开所有迎面而来的托盘。",
+      "next": "c105"
+    },
+    {
+      "id": "c105",
+      "type": "line",
+      "speaker": "aku",
+      "expression": "grin",
+      "position": "front-right",
+      "voice": "aku_c105.ogg",
+      "enter": true,
+      "text": "马上就到！让一下让一下，热汤窗口还有三分钟收第一锅，我的午饭路线不能被低速生物截断！",
+      "next": "c106"
+    },
+    {
+      "id": "c106",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "proud",
+      "position": "front-left",
+      "voice": "xieyin_c106.ogg",
+      "text": "赤羽。你每次出现都像把排队系统切成碎片的红色警报。",
+      "next": "c107"
+    },
+    {
+      "id": "c107",
+      "type": "line",
+      "speaker": "aku",
+      "expression": "grin",
+      "position": "front-right",
+      "voice": "aku_c107.ogg",
+      "text": "纠正一下，是蓝鳍金枪鱼式高效巡航。新同学，你看起来需要一个正确的午饭速度观。",
+      "next": "c108"
+    },
+    {
+      "id": "c108",
+      "type": "choice",
+      "text": "你准备先帮谁处理这场食堂潮汐？",
+      "choices": [
+        {
+          "label": "帮蟹音维持队伍秩序",
+          "setFlags": { "chose_order": true, "xieyin_affection": 2, "chapter1_first_choice": "order" },
+          "next": "c109_order"
+        },
+        {
+          "label": "跟赤羽冲刺去热汤窗口",
+          "setFlags": { "chose_speed": true, "aku_affection": 1, "chapter1_first_choice": "speed" },
+          "next": "c109_speed"
+        },
+        {
+          "label": "提议把速度和秩序合在一起",
+          "setFlags": {
+            "chose_order": true,
+            "chose_speed": true,
+            "xieyin_affection": 1,
+            "aku_affection": 1,
+            "chapter1_first_choice": "balance"
+          },
+          "next": "c109_balance"
+        }
+      ]
+    },
+    {
+      "id": "c109_order",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "你下意识站到蟹音旁边，帮她把几张被风吹乱的社团传单收回桌面，又提醒后面的同学往侧边排开。",
+      "next": "c110_order"
+    },
+    {
+      "id": "c110_order",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "flustered",
+      "position": "front-left",
+      "voice": "xieyin_c110_order.ogg",
+      "text": "反应还不错。别、别看我，我只是认可你没有把人流堵成蟹钳形。",
+      "next": "c111_order"
+    },
+    {
+      "id": "c111_order",
+      "type": "line",
+      "speaker": "aku",
+      "expression": "annoyed",
+      "position": "front-right",
+      "voice": "aku_c111_order.ogg",
+      "text": "你们两个太稳了，稳到汤都要凉了。算了，我承认这样至少不会撞到端盘子的同学。",
+      "next": "c114"
+    },
+    {
+      "id": "c109_speed",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "你被赤羽抓住手腕向前带了一步。她没有真的鲁莽冲撞，而是在空隙之间精准穿行，像早就把人群的流速算在心里。",
+      "next": "c110_speed"
+    },
+    {
+      "id": "c110_speed",
+      "type": "line",
+      "speaker": "aku",
+      "expression": "grin",
+      "position": "front",
+      "voice": "aku_c110_speed.ogg",
+      "text": "看吧！不是乱跑，是读流。食堂队伍、操场弯道、海里洋流，本质上都是路线选择题。",
+      "next": "c111_speed"
+    },
+    {
+      "id": "c111_speed",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "neutral",
+      "position": "front-left",
+      "voice": "xieyin_c111_speed.ogg",
+      "text": "速度可以有，但别把别人当成障碍物。新同学，记住这句，她偶尔会忘。",
+      "next": "c114"
+    },
+    {
+      "id": "c109_balance",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "你指了指食堂入口旁的空白地带，提议让排队的人往外侧绕一圈，同时给赶时间的社团成员留出一条单向通道。",
+      "next": "c110_balance"
+    },
+    {
+      "id": "c110_balance",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "proud",
+      "position": "front-left",
+      "voice": "xieyin_c110_balance.ogg",
+      "text": "单向通道、临时缓冲区、传单摊位后撤半米……这个方案可以执行。",
+      "next": "c111_balance"
+    },
+    {
+      "id": "c111_balance",
+      "type": "line",
+      "speaker": "aku",
+      "expression": "grin",
+      "position": "front-right",
+      "voice": "aku_c111_balance.ogg",
+      "text": "可以啊，新同学！你居然把我的速度和蟹音的横向管理缝在一起了。听起来很像一条漂亮的洄游线。",
+      "next": "c114"
+    },
+    {
+      "id": "c114",
+      "type": "event",
+      "visibleCharacters": [
+        { "characterId": "xieyin", "expression": "neutral", "position": "front-left" },
+        { "characterId": "aku", "expression": "neutral", "position": "front-right" }
+      ],
+      "next": "c115"
+    },
+    {
+      "id": "c115",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "就在你们把第一波人流送进食堂时，赤羽侧身越过阳光。你突然看见一条蓝银色的线从她肩后亮起，像鱼群掠过清澈海面。",
+      "next": "c116"
+    },
+    {
+      "id": "c116",
+      "type": "line",
+      "speaker": "aku",
+      "expression": "annoyed",
+      "position": "front-right",
+      "voice": "aku_c116.ogg",
+      "text": "喂，你刚才是不是看到了什么？你的表情像第一次在食堂汤里发现整块姜。",
+      "next": "c117"
+    },
+    {
+      "id": "c117",
+      "type": "choice",
+      "text": "你怎么回应赤羽身上一闪而过的蓝银色光线？",
+      "choices": [
+        {
+          "label": "认真问她那是不是“水流”",
+          "setFlags": { "noticed_aku_aura": true, "aku_affection": 2, "trusted_aquatic_secret": true },
+          "next": "c118_aura"
+        },
+        {
+          "label": "用玩笑说她跑得像会发光",
+          "setFlags": { "noticed_aku_aura": true, "aku_affection": 2 },
+          "next": "c118_joke"
+        },
+        {
+          "label": "看向蟹音，确认自己没有眼花",
+          "setFlags": { "noticed_aku_aura": true, "xieyin_affection": 2 },
+          "next": "c118_xieyin"
+        }
+      ]
+    },
+    {
+      "id": "c118_aura",
+      "type": "line",
+      "speaker": "aku",
+      "expression": "grin",
+      "position": "front-right",
+      "voice": "aku_c118_aura.ogg",
+      "text": "居然直接问水流？胆子不小。那我也直接回答：你现在还只是看见边缘，别急着往深水区跳。",
+      "next": "c119"
+    },
+    {
+      "id": "c118_joke",
+      "type": "line",
+      "speaker": "aku",
+      "expression": "grin",
+      "position": "front-right",
+      "voice": "aku_c118_joke.ogg",
+      "text": "会发光这个评价不错！不过真正的蓝鳍金枪鱼靠的不是发光，是耐力、速度，还有绝对不浪费午饭时间的觉悟。",
+      "next": "c119"
+    },
+    {
+      "id": "c118_xieyin",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "flustered",
+      "position": "front-left",
+      "voice": "xieyin_c118_xieyin.ogg",
+      "text": "别盯着我确认。你没有眼花，但也不要在食堂门口大声总结别人的特殊体质。",
+      "next": "c119"
+    },
+    {
+      "id": "c119",
+      "type": "event",
+      "setFlags": { "chapter1_complete": true },
+      "visibleCharacters": [
+        { "characterId": "xieyin", "expression": "proud", "position": "front-left" },
+        { "characterId": "aku", "expression": "grin", "position": "front-right" }
+      ],
+      "next": "c120"
+    },
+    {
+      "id": "c120",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "书包里的报名表又潮了一角。原本空白的名单栏浮出两行字：蟹音。赤羽。墨色像被海水轻轻推开，留下细小的盐晶光点。",
+      "next": "c121"
+    },
+    {
+      "id": "c121",
+      "type": "line",
+      "speaker": "xieyin",
+      "expression": "proud",
+      "position": "front-left",
+      "voice": "xieyin_c121.ogg",
+      "text": "今天的临时动线勉强合格。作为新生，你没有被潮汐卷走，这已经值得记录。",
+      "next": "c122"
+    },
+    {
+      "id": "c122",
+      "type": "line",
+      "speaker": "aku",
+      "expression": "grin",
+      "position": "front-right",
+      "voice": "aku_c122.ogg",
+      "text": "也值得奖励。下午操场见，我带你跑一圈真正的高速路线。放心，是人类膝盖能承受的版本。",
+      "next": "c123"
+    },
+    {
+      "id": "c123",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "【Chapter 1 完成：食堂潮汐与金枪鱼冲刺】你吃到了开学以来最热的一顿午饭，也第一次确信那张报名表不是普通社团传单。蟹音的秩序、赤羽的速度，以及你短暂看见的蓝银色水线，组成了水生生物叙事社的第一条路线。",
+      "next": "chapter2:c201"
+    }
+  ]
+}
